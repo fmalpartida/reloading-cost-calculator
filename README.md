@@ -1,4 +1,4 @@
-# Reloading Tracker 2.17.28: User Guide
+# Reloading Tracker 2.18.3: User Guide
 
 Reloading Tracker is your complete bench-to-range companion. It starts as a production log: define your loads, record every pressing session with a unique lot number, and print a label for every box on your shelf.
 
@@ -7,14 +7,14 @@ It grows with you from there. Keep one inventory of your components. Work up new
 If you also care about costs, the app covers that too. Compare your reloads with factory ammunition, track how close you are to paying off your equipment, and see a side-by-side cost breakdown for any mix of loads. This part is optional; plenty of reloaders just want the log and the data.
 
 
-> **DOWNLOAD:** A desktop version is available from the releases page: [**latest version**](https://github.com/fmalpartida/reloading-cost-calculator/releases/tag/v2.17.28). All previous versions are available [here](https://github.com/fmalpartida/reloading-cost-calculator/releases).
+> **DOWNLOAD:** A desktop version is available from the releases page: [**latest version**](https://github.com/fmalpartida/reloading-cost-calculator/releases/tag/v2.18.3). All previous versions are available [here](https://github.com/fmalpartida/reloading-cost-calculator/releases).
 
 
 Want to try it out first?
 
 > **ONLINE VERSION:** A working web version of the app is live at [**Try it out**](https://fmalpartida.github.io/reloading-cost-calculator). No install needed: open it in your browser and start logging.
 
-> **YOUR DATA IS PORTABLE.** The web and desktop versions use the same export file, so you can move between them without losing your loads, journal, range log, firearms, or targets. See [Import & Export](#12-import--export). *The web version stores nothing online; your data stays in your browser.*
+> **YOUR DATA IS PORTABLE.** The web and desktop versions use the same export file, so you can move between them without losing your loads, journal, range log, firearms, or targets. See [Import & Export](#13-import--export). *The web version stores nothing online; your data stays in your browser.*
 
 Enjoying Reloading Tracker? New features, bug fixes, and late-night coding sessions all run on coffee. If the app has saved you time at the bench, or saved you from a spreadsheet, consider buying me one!
 
@@ -76,23 +76,23 @@ Enjoying Reloading Tracker? New features, bug fixes, and late-night coding sessi
      - [Linking to a Range Session](#717-linking-to-a-range-session)
      - [Printing a Target](#718-printing-a-target)
      - [Aggregating Groups Across Targets](#719-aggregating-groups-across-targets)
-   - [Compare](#72-compare-sub-tab)
-   - [Target Generator](#73-target-generator-sub-tab)
-     - [Creating a Target Sheet](#731-creating-a-target-sheet)
-     - [Configuring Rings](#732-configuring-rings)
-     - [Layout, Page Size, and Grid](#733-layout-page-size-and-grid)
-     - [Annotations](#734-annotations)
-     - [Managing Target Sheets](#735-managing-target-sheets)
-     - [Printing a Target Sheet](#736-printing-a-target-sheet)
-8. [Cost Analysis (Break-Even)](#8-cost-analysis-break-even)
-   - [Load Selection](#81-load-selection)
-   - [Equipment Costs](#82-equipment-costs)
-   - [Reading the Chart & Stats](#83-reading-the-chart--stats)
-9. [Cost Comparison](#9-cost-comparison)
-10. [Guided Tour](#10-guided-tour)
-11. [Settings & About](#11-settings--about)
-12. [Import & Export](#12-import--export)
-13. [Tips & Notes](#13-tips--notes)
+   - [Target Generator](#72-target-generator-sub-tab)
+     - [Creating a Target Sheet](#721-creating-a-target-sheet)
+     - [Configuring Rings](#722-configuring-rings)
+     - [Layout, Page Size, and Grid](#723-layout-page-size-and-grid)
+     - [Annotations](#724-annotations)
+     - [Managing Target Sheets](#725-managing-target-sheets)
+     - [Printing a Target Sheet](#726-printing-a-target-sheet)
+8. [Performance](#8-performance)
+9. [Cost Analysis (Break-Even)](#9-cost-analysis-break-even)
+   - [Load Selection](#91-load-selection)
+   - [Equipment Costs](#92-equipment-costs)
+   - [Reading the Chart & Stats](#93-reading-the-chart--stats)
+10. [Cost Comparison](#10-cost-comparison)
+11. [Guided Tour](#11-guided-tour)
+12. [Settings & About](#12-settings--about)
+13. [Import & Export](#13-import--export)
+14. [Tips & Notes](#14-tips--notes)
 
 ---
 
@@ -141,11 +141,14 @@ Over time the Range Log becomes a searchable record that links each session to t
 
 **Step 4b (optional): Analyse your target**
 
-After a range session, open the **Targets** tab. The tab has three sub-tabs:
+After a range session, open the **Targets** tab. The tab has two sub-tabs:
 
 - **Target Analysis**: create a target record, upload a photo, set the scale using a known distance, and mark each impact. Group statistics (extreme spread, mean radius, CEP50, offset from your point of aim, and more) update as you place shots. If one target holds several loads or charges, put the impacts in colour-coded groups to compare them. Link the target to its range session to jump between the two.
-- **Compare**: shows every target linked to a range session in one table. Filter by load to see which charge gave the best group and the most consistent velocity.
 - **Target Generator**: design and print your own target sheets. Set the scoring rings, colours, and sizes, put several targets on a page, add a grid, and label each target with the load and firearm you plan to use.
+
+**Step 4c (optional): Pick your best load**
+
+Open the **Performance** tab. It puts every load you have fired side by side, with bars for velocity SD, group size and mean radius. Filter by caliber, firearm, reloads or factory, or pick the loads to compare.
 
 **Step 5 (optional): Review your costs and track break-even**
 
@@ -161,7 +164,7 @@ The more consistently you log, the more the app gives back. After a year you'll 
 
 ### Tabs at a Glance
 
-The app has seven main tabs in the bar at the top:
+The app has eight main tabs in the bar at the top:
 
 | Tab | Purpose |
 |-----|---------|
@@ -170,7 +173,8 @@ The app has seven main tabs in the bar at the top:
 | **Firearms** | Registry of your firearm profiles: type, caliber, action, barrel, and twist data, plus a photo, serial number, price, and mounted optic details |
 | **Journal** | Log pressing sessions with auto-incrementing lot numbers, dates, quantities, and notes |
 | **Range Log** | Record range sessions: firearm, distance, lots fired, round counts, performance notes |
-| **Targets** | Three sub-tabs. **Target Analysis**: upload target photos, mark impacts, and measure groups. **Compare**: one table of all targets linked to range sessions, filterable by load. **Target Generator**: design and print target sheets. |
+| **Targets** | Two sub-tabs. **Target Analysis**: upload target photos, mark impacts, and measure groups. **Target Generator**: design and print target sheets. |
+| **Performance** | Every load you have fired side by side, with bars for velocity SD, group size and mean radius |
 | **Cost Tools** | Two sub-tabs. **Cost Analysis**: when reloading pays off after your equipment costs. **Cost Comparison**: side-by-side costs for the loads you pick. |
 
 An **Editor** tab appears automatically whenever you are adding or editing an ammo entry.
@@ -185,7 +189,7 @@ A pencil-icon **Customize Tabs** button sits to the right of the tabs. Click it 
 - **Hide tabs** you do not use by unchecking them - at least one tab must always stay visible
 - **Reset to Default** to restore the original order and visibility at any time
 
-Your tab layout is saved automatically.
+Your tab layout is saved automatically. A tab added in an update, such as **Performance**, appears next to where it sits by default, so your own order is kept.
 
 ![Reloading Tracker: main application and navigation tabs](./images/header-tabs.png)
 
@@ -235,7 +239,6 @@ Click **Add Ammo** in the top-right corner, or the **+** button in the **Reloads
 
 A **Live Preview** panel on the right updates as you type. It shows the cost per round and totals for 50, 100, and 1000 rounds.
 
-<!-- IMAGE MAY NEED UPDATING: Photo field now under Notes in Ammo Information (2.17.28) -->
 ![Screenshot: Load editor: Reload Data form with live preview](./images/load-editor.png)
 
 Click **Save Load** or **Update Load** when done. The entry shows up in My Ammo right away and is available in Cost Comparison and Cost Analysis.
@@ -262,7 +265,6 @@ Click **Add Ammo** or the **+** button in the **Factory** section header. The Ed
 **Additional Fixed Cost**
 - A flat fee spread over a number of rounds, useful for background check fees (e.g. $25 over 500 rounds = $0.05/rd extra) if applicable in your State.
 
-<!-- IMAGE MAY NEED UPDATING: Photo field moved up to Ammo Information (2.17.28) -->
 ![Screenshot: Load editor: Factory Ammo Data form](images/factory-ammo.png)
 
 ### 2.3 Managing Ammo Entries
@@ -331,9 +333,17 @@ Ammo with a photo (see [2.1](#21-adding-a-reload-entry)) shows it as a thumbnail
 
 ![Screenshot: Ammo photo hover popup showing name, caliber, weight, price, and cost per round](./images/ammo-datasheet-popup.png)
 
-**Photos in the printed Data Sheet**
+**The printed Data Sheet**
 
-When you print a load's **Data Sheet**, the ammo's own photo appears at the top. For reloads, the sheet also shows a strip of photos of the linked powder, primer, bullet, and brass, when they have one (see [3.3](#33-linking-inventory-to-loads)). Untick **Include photos** at the bottom of the dialog to leave photos out.
+Click the print button on a card and choose **Data Sheet**. It sums up one load on a single page, in the same style as the range report (see [6.2](#62-managing-range-sessions)). The dialog shows it exactly as it prints.
+
+- At the top: the ammo's name, caliber, type and status, with its photo on the right.
+- A strip with the cost per round and, when you've shot it, rounds fired, average velocity with SD, and the best group.
+- **Recipe** (or **Ammo** for factory) next to **Cost per round**: the parts of the cost and the price for 50, 100 and 1,000 rounds. A reload shows photos of its linked powder, primer, bullet and brass when they have one (see [3.3](#33-linking-inventory-to-loads)).
+- **Charge workup**, when there's development data (see below).
+- **Range sessions** with a by-lot table, and **Journal lots**, when printed from the Range Log.
+
+Range figures (velocity, groups, distances) follow the Range Log's Imperial/Metric setting. The switches at the top: **Highlight** (inches or MOA first, mm/cm or MIL in metric, shown when there's a group), **Include Journal lots** and **Include photos**. The app remembers **Highlight**. A long sheet shrinks to fit one page when printed.
 
 ![Screenshot: Printed load data sheet showing the reload component photo strip in the Components section](./images/datasheet-component-photos.png)
 
@@ -451,7 +461,7 @@ To refine the load further, open the workup panel and use the **In Dev / Active*
 
 #### Workup data in the printed data sheet
 
-When you print a load's **Data Sheet** from My Ammo, it includes the Charge Workup section if there's development data: the ladder summary, the charge table with the promoted step marked, and the performance chart.
+When you print a load's **Data Sheet** from My Ammo, it includes the Charge Workup card if there's development data: the ladder summary, the charge table with the promoted step highlighted, and the performance chart.
 
 ![Screenshot: Printed load data sheet, Charge Workup section with charge table and performance chart](./images/workup-datasheet-print.png)
 
@@ -859,7 +869,7 @@ Component prices change: last year's powder price isn't today's. So each lot's c
 
 Changing only an entry's quantity keeps its rate. Changing its load, charge override, or brass override recalculates the rate at today's prices.
 
-This only affects how past lots are *recorded*. **Cost Analysis** (section 8) always uses today's prices, because it answers "at current costs, how many rounds until my equipment pays for itself?", not "what did I spend?"
+This only affects how past lots are *recorded*. **Cost Analysis** (section 9) always uses today's prices, because it answers "at current costs, how many rounds until my equipment pays for itself?", not "what did I spend?"
 
 If you used the app before this feature, your existing entries are locked in the first time you open the Journal, at the prices current then. The app has no record of what you paid earlier.
 
@@ -902,7 +912,7 @@ While a load has an open charge workup (see [2.5](#25-charge-workup-load-develop
 
 ![Screenshot: print label dialog showing LOT and QTY pre-filled from a journal entry.](./images/label-print.png)
 
-To print several labels at once, tick the checkbox at the start of each journal row you want, then click **Print N Labels** at the top of the list. The dialog previews each selected label on the left, with changed values in blue. On the right, pick the number of copies of each, the fields to print, and where to start on the sheet.
+To print several labels at once, tick the checkbox at the start of each journal row you want, then click **Print N Labels** at the top of the list. The dialog previews each selected label on the left, three across like the label sheet, with changed values in blue. On a smaller window the previews show two across, or one. On the right, pick the number of copies of each, the fields to print, and where to start on the sheet.
 
 ### 5.4 Journal Statistics
 
@@ -920,7 +930,7 @@ These totals update as you add entries. Each lot is costed at its locked-in rate
 
 The **Range Log** is where you record what happens after the ammo leaves the bench. For each range trip, add a session: pick the firearm, enter the date and distance, then list each lot you fired with its round count and notes. Lots can come from the Reloading Journal, reload batches you enter by hand, or factory ammo. Over time it becomes a searchable record linking every range trip to the lots and recipes you shot.
 
-![Screenshot: Range Log tab showing session list with expanded session](./images/range-log-overview.png)
+![Screenshot: Range Log tab showing the session list](./images/range-log-overview.png)
 
 ### 6.1 Logging a Range Session
 
@@ -958,11 +968,17 @@ For every lot you can also record how it performed:
 | **Shots** | Number of shots in the group |
 | **Cold bore** | Cold bore rounds fired |
 | **Fouling** | Fouling shots fired before recording |
-| **Shot string** | Optional. Each shot's velocity from your chronograph, separated by commas or spaces, e.g. *2810, 2815, 2798*. See below. |
+| **Shot string** | Optional. Each shot's velocity from your chronograph, separated by commas or spaces, e.g. *2810, 2815, 2798*. Or click **Import CSV** to load a Garmin Xero export. See below. |
 | **Notes** | Per-lot observations |
 
 **Entering a shot string**
-Paste the shot string from your chronograph and the app works out **Avg fps**, **ES**, and **SD** for you. Those three fields are then locked so they always match the shots. SD is the sample standard deviation, the same figure chronographs report. Clear the shot string to type the numbers yourself. The shots are saved with the session and shown when you expand it.
+Paste the shot string from your chronograph and the app works out **Avg fps**, **ES**, and **SD** for you. Those three fields are then locked so they always match the shots. SD is worked out over all the shots (population SD), the same way the Garmin Xero does. Sessions saved before 2.18.3 keep their SD until you edit them. Clear the shot string to type the numbers yourself. The shots are saved with the session. The session's range report shows them as a chart with the average and spread.
+
+**Importing from a Garmin Xero**
+Export the session from the Garmin Xero app as a CSV. Then click **Import CSV** next to the shot string and pick the file. The speed of every shot fills the shot string. Speeds are converted to fps or m/s to match your unit setting. Importing replaces what was in the field. If the file has no shot table, a message says so and the field is left as it was.
+
+**Charting a shot string**
+Once a lot has a shot string, a **Chart** button appears next to **Import CSV**. Click it to open the chart. It plots every shot in order, with lines at the minimum, maximum and average. Above the chart you see the shot count, Avg, Min, Max, ES and SD. Hover over a point to see that shot's speed.
 
 Use the **⧉** button on a lot row to copy it when you fired several similar lots. At least one lot needs ammo selected before you can save.
 
@@ -974,11 +990,10 @@ The **Imperial / Metric** toggle in the page header switches how velocity, group
 
 ### 6.2 Managing Range Sessions
 
-Sessions are listed newest first. Click a row to **expand** it and see each lot. Lots that have a target analysis show a blue edge and a **Target** chip; click the chip to open that target.
+Sessions are listed newest first. Each lot chip in the row shows the average speed and group. A lot with a shot string also shows a tiny line of its shots before the speed; hover over the chip to see how many shots. Click a row to open its **range report** (see below). The report shows every lot in full: its ammo, velocity, shot string and target.
 
-**Best group marking**: for each firearm, the lot with the smallest group gets a small gold bullseye on its lot badge, in both the collapsed and expanded views. It moves automatically when you log a better group.
+**Best group marking**: for each firearm, the lot with the smallest group gets a small gold bullseye on its lot badge. It moves automatically when you log a better group.
 
-![Screenshot: Range Log, expanded session row showing individual lot entries](./images/range-log-expanded.png)
 
 Each session row has action buttons on the right:
 
@@ -987,8 +1002,30 @@ Each session row has action buttons on the right:
 | ★ Star | Marks the session as a reference (see [Starring Sessions](#63-starring-sessions)) |
 | ✏️ Edit | Opens the session for editing, including adding and removing lots |
 | 🎯 Target | Opens the linked target in the Targets tab. Shown only when a target is linked. |
-| 🖨 Print | Prints the session's data sheet. A linked target adds its marked-up image and key statistics. |
-| ⋯ More | **Duplicate** copies the session, handy for regular outings with the same firearm at the same place. **Delete** removes the session and all its lots for good. |
+| ↗ Journal | Opens the Journal at the session's lot. Shown only when a lot came from the Journal. With several, it opens the first. |
+| 🖨 Print | Opens the range report, ready to print (see below). |
+| ⋯ More | **Print report** opens the range report, ready to print. **Duplicate** copies the session, handy for regular outings with the same firearm at the same place. **Delete** removes the session and all its lots for good. |
+
+**Range report**
+
+The range report sums up one session on a single page. It opens in a dialog, drawn exactly as it prints. Click **Print Report** to print it.
+
+At the top: the firearm and its specs, the date, distance, rounds, conditions and session notes. Then one card per lot:
+- The load name, with its lot number, type (Reload or Factory) and status.
+- Average velocity, SD, ES and group size. The average shows how sure it is: *± 7.8 fps at 95%* means the true average is very likely within 7.8 fps.
+- **Lot ammo**: the recipe used for this lot, with ✱ next to values changed from the recipe. Next to it: when the lot was pressed, its size, and the rounds fired today. Range, Journal and load notes follow.
+- **Velocity**: pick the view with the **Velocity** switch at the top of the dialog. **Per shot** plots each shot in the order fired, which shows drift, such as speed climbing as the barrel heats. **Distribution** shows one dot per shot along the speed axis, which shows how the speeds spread. Both show the average as a line and one SD either side as a shaded band. The speeds are listed below, numbered in the order fired. The report prints the view you picked.
+- **Target analysis**: when a target analysis is linked to the lot, the same layout as the target report (see [7.1.8](#718-printing-a-target)). The photo is drawn exactly as Target Analysis shows it, with its stats table and scale, and sits on the left. Beside it: the extreme spread in large type, where the group hit, and the target's details. The full group statistics follow.
+
+The switches at the top of the dialog change the report, and it prints as you set it:
+- **Units**: **Imperial** or **Metric**. It starts at the Range Log setting, and a change here becomes the Range Log setting too. It converts everything at once: velocities (fps or m/s), distances (yd or m), and groups (in or mm/cm, MOA or MIL). Targets are measured again in the chosen units, whatever units they were saved with.
+- **Highlight**: which group figure leads, the size on paper (**Inches** or **mm / cm**) or the angle (**MOA** or **MIL**). The other one follows in grey. It applies to the Group tile, the target summary and the statistics.
+- **Velocity**: **Per shot** or **Distribution**, see above.
+- **Include target photos**: untick it to leave the photos out.
+
+The app remembers your **Units**, **Highlight** and **Velocity** choices for next time. **Highlight** is shared with the other reports and the Performance tab.
+
+Offsets read as a size and a direction, e.g. *1.09 MIL low*. A long report shrinks to fit one page when printed.
 
 Use the **Search** box at the top of the page to filter sessions by firearm, date, lot number, or load name.
 
@@ -1032,13 +1069,12 @@ The load with the best (smallest) group **for its caliber** gets the same gold b
 
 ## 7. Targets
 
-The **Targets** tab has three sub-tabs:
+The **Targets** tab has two sub-tabs:
 
 - **Target Analysis**: upload a photo of your target, set the scale, mark the impacts, and get group statistics right away (extreme spread, mean radius, CEP50, windage and elevation offset, and more). If you shot several loads at the same aiming point, put the impacts in colour-coded groups to compare each load.
-- **Compare**: a sortable table of every target linked to a range session. Filter by load to see its best ES, average MV, and best group. The open button on a row takes you to that target.
 - **Target Generator**: design and print your own target sheets: scoring rings, colours, sizes, several targets per page, grid overlays, and load and firearm details for each target.
 
-![Screenshot: Targets tab showing the Target Analysis, Compare, and Target Generator sub-tab buttons](./images/targets-subtabs.png)
+![Screenshot: Targets tab showing the Target Analysis and Target Generator sub-tab buttons](./images/targets-subtabs.png)
 
 ---
 
@@ -1167,7 +1203,7 @@ The **Statistics** panel in the right sidebar shows metrics for the current view
 
 A table in the bottom-right corner of the image shows the key numbers too. It lists the distance, extreme spread, enclosing circle, mean radius, 2σ and R95 radius, 2σ ellipse, width, and height. Each value shows in your length unit, MOA, and MIL. A line sample next to each row matches the overlay drawn on the target.
 
-To move the table, drag it. Its corners turn orange when you hover over it. Each target keeps its own spot, so you can place it clear of the group. Click **Save** to keep the new spot. Prints use the same spot.
+To move the table, drag it. Its corners turn orange when you hover over it. Each target keeps its own spot, so you can place it clear of the group. Click **Save** to keep the new spot. Prints use the same spot. On paper the table is white with dark text, and a little larger, so it stays readable when the photo is shrunk to fit the report. Its corners are rounded on screen and on paper.
 
 Flyers are marked with a red triangle around the shot.
 
@@ -1277,17 +1313,25 @@ Once linked:
 
 #### 7.1.8 Printing a Target
 
-Click **Print** in the target toolbar to print the current view.
+Click **Print** in the target toolbar to open the **Target Report**. It's in the same style as the range report and the ammo data sheet, and the dialog shows it exactly as it prints, on one page.
 
-The printed sheet includes:
-- The marked-up target: impact circles, shot numbers, a dashed **ES line** between the two farthest shots, a solid **mean radius circle**, and a dashed **CEP50 circle** (with 5 or more shots)
-- The target name and view label (group name or "All Groups")
-- Key statistics: shot count, extreme spread, mean radius, POI offset, and CEP50
-- The linked lot's CBTO (or COAL), when the target is linked to a reload lot
+The report includes:
+- The target name, date, distance, shot count and the view label (group name or "All Groups"), with your notes.
+- A strip with the extreme spread and mean radius, plus the average velocity and velocity SD when the target is linked to a range session.
+- **Lot ammo**, when the target is linked to a lot: the recipe with ✱ next to values changed for this lot, when the lot was pressed, its size, the rounds fired, and the range, Journal and load notes.
+- **Velocity**, when the lot has a shot string: each shot in order, or the spread of speeds, with the speeds listed below.
+- The marked-up target: impact circles, shot numbers, the stats table on the photo, and the group overlays.
+- Where the group hit, e.g. *Center hit 0.98 in low, 0.11 in left of aim*, plus flyers and vertical stringing.
+- The target's details, and the linked range session: firearm, session date, load, lot and its CBTO (or COAL).
+- The full statistics in four columns: group geometry, point of impact, dispersion and probabilistic.
+
+At the top of the dialog, **Highlight** picks whether the length or the angle leads (e.g. inches or MOA). **Velocity** switches between **Per shot** and **Distribution**. The app remembers both choices. **Image opacity** fades the photo so the markings stand out.
 
 With several groups, the active view (All, one group, or Aggregate) is what gets printed.
 
-> Printing a **range session** from the Range Log includes the linked target's image and statistics at the bottom of the sheet; see [Section 6.2](#62-managing-range-sessions).
+An **aggregate** prints the same report. It lists its source targets, and when the sources are linked to range sessions it shows their session details. It also shows the **Lot ammo** card when every source fired the same lot, and the **Velocity** card with their shot strings joined together.
+
+> The **range report** from the Range Log also shows each lot's linked target; see [Section 6.2](#62-managing-range-sessions).
 
 ![Screenshot: Printed target output showing annotated target image with overlay graphics and key statistics table](./images/targets-print-output.png)
 
@@ -1319,59 +1363,7 @@ Click **Print** in the aggregate's toolbar. The printout matches a regular targe
 
 ---
 
-### 7.2 Compare sub-tab
-
-The **Compare** sub-tab puts every target linked to a Range Log session in one sortable table. Target Analysis is for studying one target; Compare answers the bigger question: *which load, charge, and seating depth gave the best groups and the most consistent velocity?*
-
-**Unit system**
-The **Imperial / Metric** toggle next to the Load filter is shared with the Range Log (see [Section 6.1](#61-logging-a-range-session)); changing it in one place changes both. It sets how velocity, distance, group size, and mean radius are shown here. Every row is converted, whatever unit it was recorded in, so rows are always comparable.
-
-
-![Screenshot: Compare sub-tab showing the load filter, unit toggle, summary bar with best group and avg MV, and the sortable table of target results](./images/targets-compare.png)
-
-#### How rows are populated
-
-Each target linked to a Range Log session (see [Section 7.1.7](#717-linking-to-a-range-session)) gets a row. Link a target to include it.
-
-#### Columns
-
-| Column | Source |
-|--------|--------|
-| **Date** | Date of the linked range session |
-| **Target** | Target name, with the firearm below. An amber ★ means the session is starred |
-| **Load** | Load name from the linked session lot |
-| **Charge** | Charge weight from the lot (blank for factory ammo) |
-| **CBTO / COAL** | From the lot (CBTO when available) |
-| **Dist.** | Shooting distance from the range session, converted to the selected unit system |
-| **Shots** | Number of shots recorded in the linked lot |
-| **MV** | Average muzzle velocity from the range session lot, in the selected unit system (fps or m/s) |
-| **SD** | Standard deviation of velocity from the range session lot, in the selected unit system |
-| **Group** | Extreme spread computed from the target image in Target Analysis, converted to the selected unit system |
-| **Mean R.** | Mean radius computed from the target image, converted to the selected unit system |
-
-Click a sortable column header to sort by it; click again to reverse.
-
-#### Filtering by load
-
-Use the **Load** filter at the top to show one load. A **summary bar** then shows:
-
-| Stat | Description |
-|------|-------------|
-| **Sessions** | Number of targets linked to this load |
-| **Avg MV** | Mean of average muzzle velocities across all sessions for this load |
-| **Best Group** | Lowest extreme spread (computed from the target image) across all sessions for this load |
-
-#### Best row indicator
-
-For each load, the row with the smallest Group gets a small gold bullseye in the Group column (as in the Range Log), and the row is lightly highlighted.
-
-#### Opening a target from the table
-
-Click the **open icon** (↗) at the end of a row to jump to that target in Target Analysis.
-
----
-
-### 7.3 Target Generator sub-tab
+### 7.2 Target Generator sub-tab
 
 The **Target Generator** lets you design your own printable target sheets. Set the scoring rings, layout, and annotations, then print. Sheets are saved, so you can reprint or duplicate them any time.
 
@@ -1381,7 +1373,7 @@ Click **New Target Sheet** to open the designer. It has two panels:
 
 ![Screenshot: Target Generator sub-tab showing saved sheet cards with ring colour previews, sheet names, and action buttons](./images/target-generator-list.png)
 
-#### 7.3.1 Creating a Target Sheet
+#### 7.2.1 Creating a Target Sheet
 
 Click **New Target Sheet** in the page header to open the designer with a blank sheet.
 
@@ -1399,7 +1391,7 @@ Click **Save Sheet** to save or **Cancel** to discard. The **Print** button in t
 
 ![Screenshot: Target Sheet designer, left configuration panel with sheet settings and ring controls, right panel showing real-time print preview of the target layout](./images/target-generator-designer.png)
 
-#### 7.3.2 Configuring Rings
+#### 7.2.2 Configuring Rings
 
 Each target has concentric scoring rings. Ring 1 is the centre; higher numbers are further out. A target has between **2** and **10** rings.
 
@@ -1416,7 +1408,7 @@ The **in / mm** dropdown switches units; all diameters convert automatically.
 
 The preview on the right updates as you go.
 
-#### 7.3.3 Layout, Page Size, and Grid
+#### 7.2.3 Layout, Page Size, and Grid
 
 **Layout**
 
@@ -1426,7 +1418,7 @@ Columns and rows set how many targets fit on a page. Use a dense layout (e.g. 3 
 
 Turn on **Show Grid** to print a grid over each target, a handy reference for judging point of impact. Set the **grid cell size** in the same unit as the ring diameters. The **crosshair** (centre lines) has its own toggle.
 
-#### 7.3.4 Annotations
+#### 7.2.4 Annotations
 
 When **Load** or **Gun** is on, each target on the sheet gets its own annotation block. A 2 × 3 sheet has six, labelled *Target 1*, *Target 2*, and so on. Fill them in before printing so the details are already on the sheet.
 
@@ -1452,7 +1444,7 @@ The **Load** and **Gun** toggles control which part of the block prints, so you 
 
 ![Screenshot: Target Sheet designer annotation section showing the Handload/Factory mode toggle, journal lot dropdown, firearm and distance fields, and the Apply to all button](./images/target-generator-annotations.png)
 
-#### 7.3.5 Managing Target Sheets
+#### 7.2.5 Managing Target Sheets
 
 Saved sheets appear as cards. Each card shows:
 - A thumbnail of the printed page, with every target in place
@@ -1473,25 +1465,128 @@ Click the card to reopen the sheet in the designer.
 
 ![Screenshot: Target Generator sheet list showing saved sheet cards with ring colour swatches, sheet name, layout summary, and duplicate/print/delete action buttons](./images/target-generator-cards.png)
 
-#### 7.3.6 Printing a Target Sheet
+#### 7.2.6 Printing a Target Sheet
 
 Click **Print** on a sheet card, or in the designer, to open the print dialog.
 
 The dialog shows:
 - Sheet name, page size, orientation, number of targets, and shape
-- A preview of the whole page on white paper, with every target where it will print
+- A preview of the whole page, scaled down. It's the print page itself, so it shows exactly what prints.
 
-Click **Print** to send it to your printer. The printout matches the designer preview exactly.
+Click **Print Sheet** to send it to your printer. Targets print at true size.
 
 ---
 
-## 8. Cost Analysis (Break-Even)
+## 8. Performance
+
+
+The **Performance** tab answers one question: *which load shoots best?* It puts every load you have fired side by side, reloads and factory ammo alike, with bars you can compare at a glance.
+
+Open it from the tab bar. You can also jump straight to one load:
+- In **My Ammo**, open a load's **⋯** menu and pick **Performance**.
+- In the **Range Log** statistics, hover a **Rounds by Load** card and click its Performance button.
+
+The tab then shows just that load. Add more loads, or click **Clear filters** to see them all.
+
+![Screenshot: Performance tab showing the filters, summary bar, best-of tiles, and the load list with velocity, SD, group and mean radius bars, one load opened to show its sessions](./images/performance.png)
+<!-- IMAGE: performance.png added (2.18.3), from sample data; retake with your own data if you like. Remove targets-compare.png. -->
+
+### What makes a row
+
+Each row is one load at one charge and one COAL (or CBTO). A ladder test shows one row per charge.
+
+A row gathers every Range Log lot fired with that load. A lot needs its load picked in the Range Log; lots without one are left out.
+
+Groups come from two places:
+- **Target photos**: when a target is linked to the lot (see [Section 7.1.7](#717-linking-to-a-range-session)), its measured groups are used.
+- **Range Log**: a lot without a target uses the group size you typed in the Range Log. It has no mean radius.
+
+A linked target writes its group size back to the lot, so the same group is never counted twice. Targets not linked to a lot are left out. With no filter on, the note under the list tells you how many. A filtered view doesn't mention them: without a lot they have no load, caliber or firearm to match.
+
+### Filters
+
+Filters combine. Each one narrows the list.
+
+| Filter | What it does |
+|--------|--------------|
+| **Caliber** | Only loads of that caliber |
+| **Firearm** | Only lots shot with that firearm |
+| **All / Reloads / Factory** | Reloads, factory ammo, or both |
+| **Select loads** | Tick the loads to compare just those. The list stays open, so you can tick several in a row, and the search narrows it. Click a ticked load to untick it. Each picked load shows as a chip on the line below; click × to remove it |
+
+**Clear filters** resets them all. A filter only offers choices that still have results. Your filters stay while the app is open, even when you open a target and come back. They are cleared when the app starts.
+
+### Units
+
+- **MOA / in** (or **MIL / cm**): shows groups as an angle or a size. Angles are the default, so targets shot at different distances compare fairly.
+- **Imperial / Metric**: shared with the Range Log (see [Section 6.1](#61-logging-a-range-session)). It sets velocity and group units.
+
+The app remembers both choices. **MOA / in** is shared with the reports' **Highlight** switch.
+
+### Summary bar and tiles
+
+The summary bar counts the loads, sessions, dates, rounds fired and groups measured. When every lot comes from one firearm, it names it.
+
+Three tiles show the best load for each measure:
+- **Tightest group**: the smallest average group
+- **Lowest SD**: the most consistent velocity
+- **Fastest**: the highest average velocity
+
+Click a tile to jump to that load in the list. Its row lights up for a moment. In the list, each winning figure is shown in blue.
+
+When some loads have few groups or few chrono shots, a short note reminds you to read the ranking loosely.
+
+### The load list
+
+| Column | Source |
+|--------|--------|
+| **Load** | Load name, with bullet, charge and COAL or CBTO below. Factory ammo has a **Factory** badge |
+| **Shots** | Chrono shots across the row's lots |
+| **Avg fps** | Average velocity, with a bar. Shot strings are joined, then worked out again |
+| **SD** | Standard deviation of velocity, with a bar |
+| **ES** | Extreme spread of velocity |
+| **Group** | Average group size, with a bar |
+| **Mean R.** | Average mean radius from the target photos, with a bar |
+
+Each group on a target counts on its own. A target without groups counts as one group.
+
+The thin line over the group and mean radius bars runs from the best group to the worst. On the velocity bar it runs from the slowest shot to the fastest; it needs a shot string. Velocity bars start just under the slowest shot in view, not at zero, so loads of similar speed can be told apart. Filter to one caliber for the clearest picture. When two loads' lines overlap, they are not clearly different yet. Hover the bar to see the figures.
+
+All bars in a column share one scale. For SD, group and mean radius, a shorter bar is better.
+
+Click a column header to sort by it. Click again to reverse. The list starts sorted by group, smallest first.
+
+### Seeing each session
+
+Click a row, or its chevron, to see what is behind it. There is one line per target, and one per lot that has no target. Each line sits under the same columns:
+- Date and target name (or lot number), with the firearm, distance and how far the group centre landed from your point of aim (when you set one). A group typed in the Range Log says **group entered by hand**.
+- Shots, average velocity, SD and ES of its Range Log lot
+- Group size and mean radius of each of its groups
+
+Each line ends with two buttons. The **target** button (a target with an arrow) opens the target in Target Analysis; it only shows when the line has a target. The **open** button (↗) opens the session in the Range Log.
+
+### Printing the report
+
+Click **Print Report** at the top of the tab. A preview opens, in the same style as the other reports. Check it, then click **Print Report** again.
+
+The report prints what you see:
+- Only the loads that match your filters, listed as chips at the top
+- In the order you sorted them
+- In your units, with MOA or inches as you chose
+
+It shows the summary, the three best-of figures and the load list with its bars. Rows holding a best figure are highlighted. A short list shrinks a little to fit one page. A long list prints at full size over several pages, with the column titles on each page.
+
+![Screenshot: Performance analysis full view](images/performance-analysis.png)
+
+---
+
+## 9. Cost Analysis (Break-Even)
 
 **Cost Analysis** compares the running cost of reloading, including your equipment, with buying factory ammo, and shows when reloading becomes cheaper overall.
 
 ![Screenshot: Cost Analysis tab: full view](images/cost-analysis.png)
 
-### 8.1 Load Selection
+### 9.1 Load Selection
 
 The left column lists your reload and factory entries.
 
@@ -1519,7 +1614,7 @@ Rounds you log in the **Journal** are added here automatically. The number next 
 
 This helps if you were reloading before you started the journal: enter your earlier round count as a baseline, and the journal adds to it. Starting fresh? Leave it at zero.
 
-### 8.2 Equipment Costs
+### 9.2 Equipment Costs
 
 The right column holds your one-time equipment costs (press, dies, tumbler, scale, and so on).
 
@@ -1533,7 +1628,7 @@ Turn off the **Include** switch to leave it out.
 
 ![Screenshot: Equipment Costs panel with several items entered](./images/equipment-costs.png)
 
-### 8.3 Reading the Chart & Stats
+### 9.3 Reading the Chart & Stats
 
 The **stats bar** in the middle column shows the main values behind the break-even calculation:
 
@@ -1566,7 +1661,7 @@ If reloading costs more per round than factory, the lines never cross and a warn
 
 ---
 
-## 9. Cost Comparison
+## 10. Cost Comparison
 
 **Cost Comparison** lets you pick any mix of reload and factory entries and compare their costs side by side.
 
@@ -1593,7 +1688,7 @@ Use the **Search** box above the selection list to filter by name, caliber, type
 
 ---
 
-## 10. Guided Tour
+## 11. Guided Tour
 
 Click **Tour** in the top navigation bar to start the built-in walkthrough at any time.
 
@@ -1613,7 +1708,7 @@ You can close the tour at any time. It's meant to help new users find their way.
 
 ---
 
-## 11. Settings & About
+## 12. Settings & About
 
 The top right of the header has an **About** button and a **Settings** button.
 
@@ -1628,7 +1723,7 @@ The app starts in the **dark theme**. With **Follow System Theme** on, it follow
 
 ---
 
-## 12. Import & Export
+## 13. Import & Export
 
 Your whole library can be saved to a file and restored later, or moved to another computer. That includes ammo entries, tax defaults, equipment costs, load selections, components, journal, range log, firearms, and targets, with all photos.
 
@@ -1650,7 +1745,7 @@ Exports from earlier versions (`.json` files) still import. They don't include t
 
 ---
 
-## 13. Tips & Notes
+## 14. Tips & Notes
 
 - **Your data lives on your device.** Nothing is stored online, so **Export** regularly to keep a backup.
 - **Prices drive every cost.** Results are only as good as the prices you enter. Update them when you buy a new batch.
