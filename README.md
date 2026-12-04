@@ -200,7 +200,7 @@ Your tab layout is saved automatically. A tab added in an update, such as **Perf
 
 ## 2. My Ammo
 
-The **My Ammo** tab is your ammunition library. Reloads come first, then factory ammo, each sorted from cheapest to most expensive. Each group's header has a **+** button to add an entry of that type. Inside each group, entries are split into **Handgun**, **Rifle**, and **Shotgun**, with anything else under **Uncategorized**.
+The **My Ammo** tab is your ammunition library. Reloads come first, then factory ammo, each sorted by name, A to Z. Each group's header has a **+** button to add an entry of that type. Inside each group, entries are split into **Handgun**, **Rifle**, and **Shotgun**, with anything else under **Uncategorized**.
 
 ![Screenshot: My Ammo tab showing reload and factory cards](./images/my-ammo.png)
 
@@ -299,7 +299,7 @@ Use the **Search** box to filter cards by name, caliber, type, or component name
 
 When the **Reloads** or **Factory** section holds more than one caliber, a **caliber filter** appears in its header. Each section filters on its own: you can show only your 6.5 Creedmoor reloads and still see all factory ammo. The filter works with search and the retired toggle, and the count at the top follows it. If nothing is left to show, click **Clear Filters** to reset the search and both filters.
 
-Switch between **Cards** and **Table** with the buttons next to the search box. Table view is denser and easier to scan when you have many entries. Long bullet, powder and primer names end in **…**; hover to see the full name. The action buttons stay at the right edge while the table scrolls sideways. In card view, the sort menu picks both the field and the direction, for example **Price: low to high**. In table view, click a column header to sort.
+Switch between **Cards** and **Table** with the buttons next to the search box. Table view is denser and easier to scan when you have many entries. Long bullet, powder and primer names end in **…**; hover to see the full name. The action buttons stay at the right edge while the table scrolls sideways. Both views start sorted by name, A to Z. In card view, the sort menu picks both the field and the direction, for example **Price: low to high**. In table view, click a column header to sort. Switching views goes back to A to Z.
 
 When any ammo is at or below its alert, or out of stock, a **Low stock** tag appears under the title. Click it to see only what you need to press or buy.
 
@@ -647,9 +647,9 @@ For brass, an **Info** column holds the same Consistency & Fit and Annealing ico
 
 **Sorting**
 
-In **Card view**, the sort menu orders components by name, price, or stock, in either direction (for example **Stock: low to high**), or **None** (the order you added them).
+In **Card view**, the sort menu orders components by name, price, or stock, in either direction (for example **Stock: low to high**), or **None** (the order you added them). It starts on **Name: A–Z**.
 
-In **Table view**, click the **Name**, **Price**, or **Stock** column header instead. Each click cycles through ascending, descending, and no sort. Switching views resets the sort to **None**.
+In **Table view**, click the **Name**, **Price**, or **Stock** column header instead. The table starts sorted by name, A to Z. Each click cycles through ascending, descending, and no sort. Switching views goes back to A to Z.
 
 **Photo thumbnails**
 
@@ -1280,6 +1280,8 @@ New impacts go into the selected group. To move a shot, switch to **Edit** mode,
 
 Each group gets its own colour. Its markers, overlays (ES line, mean radius circle), and list row all use that colour, so you can tell the loads apart at a glance.
 
+In the **All** view, the stats table on the photo shows each group in its own column, headed by its colour. With one group, the table is titled with that group's name. Printed reports show the same table.
+
 ![Screenshot: Targets canvas with two colour-coded groups and the Groups section in the sidebar showing each group's name and shot count](./images/targets-groups.png)
 
 #### 7.1.6 Aggregate View
@@ -1305,6 +1307,7 @@ In the **Configuration** sidebar, the **Linked session** field (under **Range se
 
 Once linked:
 - An arrow button next to the session takes you to it in the Range Log.
+- The session's ammo, charge, and date show under the field, as in the list.
 - The linked lot's **CBTO** (or **COAL** when no CBTO is recorded) appears below the session, and on the printed target.
 - In the Range Log, the linked session gets a **target icon**. Click it to come back here.
 - **Printing** the linked range session adds this target's image and key statistics automatically (see [Section 7.1.8](#718-printing-a-target) and [Section 6.2](#62-managing-range-sessions)).
@@ -1563,7 +1566,10 @@ Click a row, or its chevron, to see what is behind it. There is one line per tar
 - Shots, average velocity, SD and ES of its Range Log lot
 - Group size and mean radius of each of its groups
 
-Each line ends with two buttons. The **target** button (a target with an arrow) opens the target in Target Analysis; it only shows when the line has a target. The **open** button (↗) opens the session in the Range Log.
+Each line ends with three buttons:
+- **Target** (a target with an arrow) opens the target in Target Analysis. It only shows when the line has a target.
+- **Print** (🖨) opens the session's range report, the same one the Range Log prints (see [6.2](#62-managing-range-sessions)).
+- **Open** (↗) opens the session in the Range Log.
 
 ### Printing the report
 
