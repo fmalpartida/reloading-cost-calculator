@@ -1,4 +1,4 @@
-# Reloading Tracker 2.18.3: User Guide
+# Reloading Tracker 2.19.1: User Guide
 
 Reloading Tracker is your complete bench-to-range companion. It starts as a production log: define your loads, record every pressing session with a unique lot number, and print a label for every box on your shelf.
 
@@ -7,7 +7,7 @@ It grows with you from there. Keep one inventory of your components. Work up new
 If you also care about costs, the app covers that too. Compare your reloads with factory ammunition, track how close you are to paying off your equipment, and see a side-by-side cost breakdown for any mix of loads. This part is optional; plenty of reloaders just want the log and the data.
 
 
-> **DOWNLOAD:** A desktop version is available from the releases page: [**latest version**](https://github.com/fmalpartida/reloading-cost-calculator/releases/tag/v2.18.3). All previous versions are available [here](https://github.com/fmalpartida/reloading-cost-calculator/releases).
+> **DOWNLOAD:** A desktop version is available from the releases page: [**latest version**](https://github.com/fmalpartida/reloading-cost-calculator/releases/tag/v2.19.1). All previous versions are available [here](https://github.com/fmalpartida/reloading-cost-calculator/releases).
 
 
 Want to try it out first?
@@ -100,65 +100,81 @@ Enjoying Reloading Tracker? New features, bug fixes, and late-night coding sessi
 
 ### Recommended Workflow
 
-Reloading Tracker follows the way reloading actually works. Steps 1 to 4 are the core workflow for any reloader. Step 5 adds cost and break-even tracking for those who want it.
+The tabs follow the way reloading works, from the bench to the range. The steps without *(optional)* are the core. The others add detail when you want it.
 
 ![Reloading Tracker: main application and navigation tabs](./images/header-tabs.png)
 
-**Step 1: Define your loads**
+**Step 1: Add your components**
 
-Before you can log sessions, the application needs to know what you are reloading. You have two ways to add a load:
+Open **My Components** and add the powders, primers, bullets, and brass you use. Enter what you paid for each. Add how much you have on hand if you want to track stock. See [My Components](#3-my-components).
 
-- **Direct entry in My Ammo.** Open the Editor tab and fill in the load details. This is the fastest way to get started.
-- **Build a component library first (recommended).** Go to **My Components** and add your powders, primers, bullets, and brass. When you create a load, pick each component from that list instead of typing it in. When a price changes, you update it in one place and every load that uses it updates too.
+Your loads are built from these components. When a price changes, you update it here once, and every load that uses it follows.
 
-> **If you plan to use the cost features**, enter what you actually paid, including shipping if it changes the per-unit cost much. Update the price whenever you buy a new batch.
+> **For the cost features**, enter the price before tax and add the shipping you paid. Taxes are added in My Ammo (see [Default Taxes & Fees](#24-default-taxes--fees)), so including them here would count them twice. Update the price when you buy a new batch.
 
-If you use Cost Analysis or Cost Comparison, also add at least one **factory ammo** entry with its box price, taxes, and fees. It's the baseline your reloads are compared against.
+**Step 2 (optional): Add your firearms**
 
-**Step 2a (optional): Work up a new load**
+Open **Firearms** and add each gun with its caliber, barrel, and optic. See [Firearms Registry](#4-firearms-registry). You can skip this step: when you type a new firearm in the Range Log, it's added as a basic profile you can fill in later.
 
-If you are developing a new load, set its status to **In Development** and set up a **Charge Ladder** in the Editor. Then open the **Charge Workup** panel (ladder icon on the load card or table row). From there you plan charges, log pressing sessions, record velocity and accuracy at the range, and promote the winning charge to your load. See [Charge Workup](#25-charge-workup-load-development) for details.
+**Step 3: Define your loads**
 
-**Step 2b: Log your pressing sessions in the Journal**
+In **My Ammo**, click **Add Ammo**. For a reload, pick each component from your list and enter the charge and COAL. For factory ammo, enter the box price and the rounds per box.
 
-Every time you sit down at the press, open the **Journal** tab and add an entry: pick the load, then enter the date and the number of rounds you made. The app assigns the next lot number for you.
+You can type a component by hand instead of picking it. Picking is better: prices, stock, and the **Missing** badge all depend on the link.
 
-Over time these entries build a production history: what you made, when, and how much. That record is useful on its own, and it also feeds Cost Analysis if you track break-even.
+If you use Cost Analysis or Cost Comparison, add at least one factory ammo entry. It's the baseline your reloads are compared against.
 
-**Step 3: Print lot labels**
+**Step 4 (optional): Work up a new load**
 
-After logging a session, click **Print** on the journal entry. The label dialog opens with the lot number and quantity filled in. Check the label (load name, caliber, components, COAL) and print it. Stick it on the ammo box before it goes on the shelf, so every box traces back to a lot in the journal. You can also print an extra label for your paper log book.
+To develop a new load, set its status to **In Development**. Then open the **Charge Workup** panel with the ladder icon on the load, and start a charge ladder. From there you plan the charges, log what you press, record results from the range, and promote the best charge to your load. Once the charge is settled, you can tune the seating depth with a COAL or CBTO ladder. See [Charge Workup](#25-charge-workup-load-development).
 
-**Step 4: Take it to the range and log the session**
+**Step 5: Log what you press in the Journal**
 
-After a range trip, open the **Range Log** tab and add a session. Choose the firearm, the date, the distance, and the lots you shot. You can log several lots in one session, each with its own round count, charge weight, COAL, and notes.
+Each time you sit at the press, open the **Journal** and add an entry. Pick the load, then enter the date and the number of rounds. The app gives the lot its number.
 
-The firearm list comes from the **Firearms** tab, so you don't retype names and your results stay tied to the same gun. If you type a firearm that isn't in the list yet, it's added for you as a basic profile you can fill in later.
+Shortcut: in **My Ammo**, click **Log to Journal** (the journal icon) on a reload. The entry opens with that load already picked.
 
-Over time the Range Log becomes a searchable record that links each session to the lots and recipes you shot. Star sessions with great results, then use the starred filter to find them when you're deciding what to reload next.
+If the load's components are linked, click **Deduct from stock** on the entry. It takes what you used out of My Components.
 
-> **The bench-to-range loop.** The Journal tells you what you made and when. The Range Log tells you how each lot performed. Together they show which loads are worth pressing again and which need more work.
+Over time the Journal becomes your production history: what you made, when, and how much. It also feeds Cost Analysis.
 
-**Step 4b (optional): Analyse your target**
+**Step 6: Print lot labels**
 
-After a range session, open the **Targets** tab. The tab has two sub-tabs:
+Click **Print** on the journal entry. The label opens with the lot number and quantity filled in. Check it and print it. Stick it on the ammo box, so every box traces back to its lot.
 
-- **Target Analysis**: create a target record, upload a photo, set the scale using a known distance, and mark each impact. Group statistics (extreme spread, mean radius, CEP50, offset from your point of aim, and more) update as you place shots. If one target holds several loads or charges, put the impacts in colour-coded groups to compare them. Link the target to its range session to jump between the two.
-- **Target Generator**: design and print your own target sheets. Set the scoring rings, colours, and sizes, put several targets on a page, add a grid, and label each target with the load and firearm you plan to use.
+**Step 7: Log your range session**
 
-**Step 4c (optional): Pick your best load**
+After a range trip, open the **Range Log** and add a session. Choose the firearm, the date, the distance, and the lots you shot. Each lot has its own round count, charge, COAL, and notes.
 
-Open the **Performance** tab. It puts every load you have fired side by side, with bars for velocity SD, group size and mean radius. Filter by caliber, firearm, reloads or factory, or pick the loads to compare.
+Shortcuts: in the **Journal**, click **Log to Range Log** on a lot to log it straight away. For factory ammo, click **Log to Range Log** (the target icon) on its card in **My Ammo**.
 
-**Step 5 (optional): Review your costs and track break-even**
+For velocity, paste the shot string from your chronograph, or import a Garmin Xero CSV. The app works out the average, ES, and SD.
 
-Once you have journal entries, open **Cost Analysis** and switch to **Rounds** mode. Your journal rounds are added to your reloads automatically. The chart shows how close you are to break-even, and the stats show how many rounds are left until your equipment pays for itself and how much you've saved so far.
+Click a session to open its range report. Star the sessions with great results, so you can find them when you choose what to reload next.
 
-Use **Cost Comparison** any time to see which of your loads is cheapest, or whether a factory box would have cost less than your reload.
+> **The bench-to-range loop.** The Journal tells you what you made. The Range Log tells you how each lot shot. Together they show which loads are worth pressing again.
+
+**Step 8 (optional): Analyse your targets**
+
+Open **Targets**. In **Target Analysis**, add a photo of the target, set its scale, and mark each shot. The group statistics update as you go: extreme spread, mean radius, offset from your aim point, and more. Link the target to its range session to move between the two.
+
+Before you go, you can design and print your own target sheets in **Target Generator**.
+
+**Step 9 (optional): Find your best load**
+
+Open **Performance**. It puts every load you've fired side by side, with bars for velocity, SD, group size, and mean radius. Filter by caliber, firearm, or type, or pick the loads to compare. See [Performance](#8-performance).
+
+For one load, click its name in My Ammo. Its data sheet shows its results by charge.
+
+**Step 10 (optional): Review your costs**
+
+Once you have journal entries, open **Cost Analysis** and switch to **Rounds** mode. Your journal rounds are added for you. The chart shows how close you are to break-even and how much you've saved.
+
+Use **Cost Comparison** to see which load is cheapest, or whether a factory box would have cost less.
 
 ---
 
-The more consistently you log, the more the app gives back. After a year you'll have a full production and performance record of every lot you've pressed and, if you use the cost features, a real picture of what reloading saves you.
+Log consistently and, after a season, you'll have a full record of every lot you've pressed and how it shot.
 
 ---
 
@@ -269,11 +285,13 @@ Click **Add Ammo** or the **+** button in the **Factory** section header. The Ed
 
 ### 2.3 Managing Ammo Entries
 
-Each card leads with the load itself. The header shows the name and caliber. Below it, the recipe sits in two columns: powder and charge next to bullet and weight, then COAL or CBTO, then primer next to brass. The quantities line up on the right of each column. Factory ammo shows the bullet and its shell specs instead.
+Each card leads with what sets the load apart. The header shows the name and caliber. Below it, the top row shows the **Bullet** and its weight, the **Powder** and its charge, and the **COAL** or **CBTO**. Amounts are in bold. A smaller grey line under it lists the primer and brass, which are often the same across loads. Shotshells show the shot or slug instead of the bullet, and the wad on the grey line. Factory ammo shows the bullet and its shell specs.
 
-Under the recipe, a small line shows the stock pill and the cost per round. A note shows as a short preview; hover over it to read it all.
+A card without a photo shows a colored **caliber tag** in its place, for example *9mm* or *45 ACP*. Each caliber gets its own color, in the order your calibers first appear. Up to eight calibers never share a color. Every card also has a thin left edge in its caliber color, photo or not. To turn the edge off, use **Caliber Color Edge** in Settings.
 
-On a card, the action buttons appear when you hover over it. In table view they're always in the row. These are the actions:
+The line at the bottom shows the stock pill, when you last used the load, and the cost per round. Last used reads like *Shot 12 days ago* or *Pressed Mar 3*. It comes from your Journal and Range Log. A note shows as a short preview; hover over it to read it all.
+
+On a card, the **⋯** button is always there. The other action buttons appear when you hover over the card. In table view they're all in the row. These are the actions:
 
 | Button | Action |
 |--------|--------|
@@ -281,7 +299,7 @@ On a card, the action buttons appear when you hover over it. In table view they'
 | 🎯 Log to Range Log | Factory ammo only. Opens a short dialog to log rounds fired. See below. |
 | ✏️ Edit | Opens the entry in the Editor tab |
 | 🖨 Print | For reloads, lets you print a label or the data sheet. Factory ammo opens its data sheet straight away. |
-| ⋯ More | **Duplicate** (useful for variants of the same load), **Set to** another status, and **Delete**. |
+| ⋯ More | **Performance**, **Pin to top** (or **Unpin**), **Duplicate** (useful for variants of the same load), **Set to** another status, and **Delete**. |
 
 **Logging from My Ammo**
 
@@ -293,23 +311,38 @@ The buttons don't appear on retired or draft ammo.
 
 Delete asks you to confirm and names the load. If the load has Journal history, the dialog also offers **Retire instead**, which hides it and keeps that history.
 
-Click the **⌄** chevron at the right of the stock line to expand a card and see the full component cost breakdown, status and volume costs. Click the small arrow at the left of the **Reloads** or **Factory** header to collapse that whole section; the app remembers it.
+Click the **⌄** chevron at the right of the stock line to expand a card and see the full component cost breakdown and volume costs. Click the small arrow at the left of the **Reloads** or **Factory** header to collapse that whole section; the app remembers it.
 
-Use the **Search** box to filter cards by name, caliber, type, or component name.
+**Finding ammo**
 
-When the **Reloads** or **Factory** section holds more than one caliber, a **caliber filter** appears in its header. Each section filters on its own: you can show only your 6.5 Creedmoor reloads and still see all factory ammo. The filter works with search and the retired toggle, and the count at the top follows it. If nothing is left to show, click **Clear Filters** to reset the search and both filters.
+Use the **Search** box to filter by name, caliber, type, or component name. The words you typed are highlighted on the cards and in the table.
 
-Switch between **Cards** and **Table** with the buttons next to the search box. Table view is denser and easier to scan when you have many entries. Long bullet, powder and primer names end in **…**; hover to see the full name. The action buttons stay at the right edge while the table scrolls sideways. Both views start sorted by name, A to Z. In card view, the sort menu picks both the field and the direction, for example **Price: low to high**. In table view, click a column header to sort. Switching views goes back to A to Z.
+The row under the page title holds the count and the **filter chips**. Click a chip to turn it on; click it again to turn it off. Each chip shows how many loads it matches.
 
-When any ammo is at or below its alert, or out of stock, a **Low stock** tag appears under the title. Click it to see only what you need to press or buy.
+| Chip | Shows |
+|------|-------|
+| **Low stock** | Ammo at or below its alert, or out of stock. Appears only when something needs pressing or buying. |
+| **In stock** | Only ammo with rounds in hand. It hides used-up ammo, reloads with no Journal lots, and factory ammo with no boxes added. The app remembers it. |
+| **Active**, **In Dev**, **Draft** | Ammo with that status. Turn on several to see any of them. A chip appears only when some ammo has that status. |
+| **Has workup** | Ammo with a charge or seating workup, or in development. |
 
-To hide ammo with nothing in hand, click the **no-stock filter** button in the header (the empty box). It hides ammo whose rounds are all used, reloads with no Journal lots, and factory ammo with no boxes added. The count under the title then ends with an **"N without stock hidden"** link. Click it, or the button again, to show them. Everything shows by default, and the app remembers your choice.
+When the **Reloads** or **Factory** section holds more than one caliber, **caliber chips** appear in its header bar, each with a count. Click a caliber to show only that caliber; click it again, or **All**, to go back. Each section filters on its own: you can show only your 6.5 Creedmoor reloads and still see all factory ammo. All chips work together with search. If nothing is left to show, click **Clear Filters** to reset the search and all the chips.
+
+**Pinned ammo**
+
+Pick **Pin to top** in a load's **⋯** menu to keep it at the top of its section. A small pin shows before its name. Pinned ammo stays on top whatever the sort, in cards and in the table. Pick **Unpin** to put it back in order.
+
+**Cards and table**
+
+Switch between **Cards** and **Table** with the buttons next to the search box. Table view is denser and easier to scan when you have many entries. Long bullet, powder and primer names end in **…**; hover to see the full name. The action buttons stay at the right edge while the table scrolls sideways. In the table, rows without a photo show the caliber tag in the Photo column.
+
+Both views start sorted by name, A to Z. In card view, the sort menu picks both the field and the direction, for example **Price: low to high**. **Recently used** puts the ammo you pressed or shot most recently first; ammo you never used goes last. In table view, click a column header to sort. Switching views goes back to A to Z.
 
 **Stock display**
 
-Ammo that tracks stock shows a **stock pill** on the card and a **Stock** column in table view. Factory ammo shows rounds and boxes left, e.g. *250 rds · 5 boxes* on the card and *250 rds (5 boxes)* in the table (see [2.2](#22-adding-a-factory-ammo-entry)). Reloads show the rounds left in their active Journal lots, e.g. *240 rds*, which matches the Journal's **Remaining** column (see [2.1](#21-adding-a-reload-entry)). Ammo with no stock tracked shows nothing.
+Ammo that tracks stock shows a **stock pill** on the card and a **Stock** column in table view. Factory ammo shows rounds and boxes left, e.g. *250 rds · 5 boxes* on the card and *250 rds (5 boxes)* in the table (see [2.2](#22-adding-a-factory-ammo-entry)). Reloads show the rounds left in their active Journal lots, e.g. *240 rds*, which matches the Journal's **Remaining** column (see [2.1](#21-adding-a-reload-entry)). Ammo with no stock tracked shows a grey **Not tracked** pill. Hover over it to see how to start tracking.
 
-On the card, the pill sits on the line under the recipe. Its color shows where you stand: **green** while you have stock, **orange** at or below your **Alert Below** threshold, and **red** at zero. The table view shows the same pill. Hover over the pill to see how the number is worked out.
+On the card, the pill sits on the line under the recipe. Its color shows where you stand: **green** while you have stock, **orange** at or below your **Alert Below** threshold, and **red** at zero. Draft and retired ammo shows zero in grey, since you don't expect stock there. The table view shows the same pill. Hover over the pill to see how the number is worked out.
 
 ![Screenshot: Expanded ammo card showing component breakdown](images/ammo-viewer.png)
 
@@ -323,7 +356,7 @@ Only components linked from My Components (see [3.3](#33-linking-inventory-to-lo
 
 **Value on hand**
 
-Each section header (**Reloads**, **Factory**) shows what your ammo on hand is worth: rounds left × cost per round. The **Total** at the top right adds both sections. Retired loads never count. Search and the **Low stock** tag don't change the totals; a section's caliber filter does.
+Each section header (**Reloads**, **Factory**) shows what your ammo on hand is worth: rounds left × cost per round. The **Total** at the right end of the filter row adds both sections. Retired loads never count. Search and the **Low stock** tag don't change the totals; a section's caliber filter does.
 
 **Photo thumbnails**
 
@@ -335,21 +368,24 @@ Ammo with a photo (see [2.1](#21-adding-a-reload-entry)) shows it as a thumbnail
 
 **The printed Data Sheet**
 
-Click the print button on a card and choose **Data Sheet**. It sums up one load on a single page, in the same style as the range report (see [6.2](#62-managing-range-sessions)). The dialog shows it exactly as it prints.
+Click the ammo's name on its card or table row to open its **Data Sheet**. You can also click the print button and choose **Data Sheet**. It sums up one load on a single page, in the same style as the range report (see [6.2](#62-managing-range-sessions)). The dialog shows it exactly as it prints.
 
-- At the top: the ammo's name, caliber, type and status, with its photo on the right.
-- A strip with the cost per round and, when you've shot it, rounds fired, average velocity with SD, and the best group.
+- At the top: the ammo's photo on the left of its name, with the caliber, type and status below. The cost per round sits on the right.
+- When you've shot it, a strip with rounds fired, average velocity with SD, and the best group.
 - **Recipe** (or **Ammo** for factory) next to **Cost per round**: the parts of the cost and the price for 50, 100 and 1,000 rounds. A reload shows photos of its linked powder, primer, bullet and brass when they have one (see [3.3](#33-linking-inventory-to-loads)).
-- **Charge workup**, when there's development data (see below).
-- **Range sessions** with a by-lot table, and **Journal lots**, when printed from the Range Log.
+- **Performance**, once you've shot it. Factory ammo gets one row covering every session; a reload gets one row per charge, with average velocity, SD, ES, group, mean radius and 2σ radius, each with a bar like the Performance tab (see [8](#8-performance)). When a charge has several lots or groups, the row shows their average, with the min–max under each bar. Groups average in the highlighted unit. The current charge is in bold and highlighted. The best group and lowest SD are in blue.
+- **Charge workup**, a chart of the ladder, when there's development data (see below).
+- **Performance by COAL** (or **CBTO**) and a **Seating workup** chart, when the load has a seating ladder (see below).
+- **Velocity & group by charge**, for a reload without a workup that you've fired at two or more charges: the same chart as the Charge Workup panel, from your Range Log lots.
+- **Range sessions** with a by-lot table, and **Journal lots**, when printed from the Range Log statistics. With these, the sheet is titled **Ammo Range Report**; opened elsewhere it's the **Ammo Datasheet**.
 
-Range figures (velocity, groups, distances) follow the Range Log's Imperial/Metric setting. The switches at the top: **Highlight** (inches or MOA first, mm/cm or MIL in metric, shown when there's a group), **Include Journal lots** and **Include photos**. The app remembers **Highlight**. A long sheet shrinks to fit one page when printed.
+The switches at the top: **Units** (Imperial or Metric, for velocity, groups and distances), **Highlight** (inches or MOA first, mm/cm or MIL in metric, shown when there's a group), **Include Journal lots** and **Include photos**. **Units** starts at your Settings choice. Once you change it here, the data sheet remembers your choice. The app also remembers **Highlight**. A long sheet shrinks to fit one page when printed.
 
 ![Screenshot: Printed load data sheet showing the reload component photo strip in the Components section](./images/datasheet-component-photos.png)
 
 ### Load Status
 
-Every ammo entry has a **status** that shows where it is in your development cycle. The status badge appears on each card and in the table's Status column.
+Every ammo entry has a **status** that shows where it is in your development cycle. Draft, In Development and Retired cards show it as a tag on the top edge. The table shows it as a softly colored pill in the Status column. In Development rows are also tinted blue, and retired rows are dimmed.
 
 | Status | Meaning |
 |--------|---------|
@@ -359,8 +395,7 @@ Every ammo entry has a **status** that shows where it is in your development cyc
 | **Retired** | Recipe superseded or no longer in use. Hidden from default views but preserved in all history and journal entries. |
 
 **Changing the status**
-- In card view: open the card's **⋯** menu and pick **Set to** a status, or expand the card (**⌄**) and use the **Status** selector. Each status in the selector has a one-line description.
-- In table view: use the **Status** dropdown in the Status column.
+- In card or table view: open the **⋯** menu and pick **Set to** a status.
 - In the Editor: the Status field appears in the Ammo Information section next to the load type.
 
 ![Screenshot: Load Editor showing expanded load status](images/load-editor-status.png) 
@@ -374,9 +409,19 @@ Retired entries are hidden by default. When a section has retired entries, a **"
 
 ### 2.5 Charge Workup (Load Development)
 
-The **Charge Workup** panel is the built-in load development workflow. Plan a charge ladder, log pressing sessions from the panel, record velocity and group size for each step, and promote the winning charge to your load.
+The **Charge Workup** panel is the built-in load development workflow. Plan a charge ladder, log pressing sessions from the panel, record velocity and group size for each step, and promote the winning charge to your load. Then tune the seating depth the same way.
 
 #### Setting up a charge ladder
+
+A reload that is **In Development** shows a **ladder icon (⟑)** on its card and in the table's action column. You can start the ladder from the panel or from the Editor.
+
+**From the panel**
+
+1. Click the ladder icon. With no ladder yet, the panel offers **Start charge ladder** and **Start seating ladder**.
+2. Click **Start charge ladder**. Fill in **Lowest**, **Highest**, **Step** and **Rds/step**. They start two steps either side of the current charge.
+3. Click **Start ladder**.
+
+**From the Editor**
 
 1. Create or edit a reload entry and set **Status** to **In Development**.
 2. A **Charge Ladder Setup** section appears at the bottom of the Editor form. Fill in:
@@ -388,9 +433,11 @@ The **Charge Workup** panel is the built-in load development workflow. Plan a ch
 | **Step size** | Increment between each step (e.g. 0.5 gr) |
 | **Rounds per step** | How many rounds to press at each charge weight (e.g. 20) |
 
-3. Save the load. A **ladder icon (⟑)** now appears on the load card and in the table's action column.
+3. Save the load.
 
 ![Screenshot: load card showing the ladder workup icon in the action buttons](./images/workup-ladder-icon.png)
+
+A dot on the ladder icon shows the seating workup: **orange** while it or a charge retune is open, **green** once it's done.
 
 #### The Charge Workup panel
 
@@ -432,12 +479,13 @@ Charges you haven't loaded yet are checked. Charges that already have a lot star
 
 Once at least two steps have results in the Range Log, a chart appears below the table:
 
-- **Avg fps** (solid blue line, left axis): average muzzle velocity per charge weight.
-- **Lot fps** (blue diamonds): the velocity of each lot, showing the spread when a charge has several lots.
-- **Best Group** (dashed amber line, right axis): the best group at each charge. The axis is flipped, so smaller groups sit higher.
-- **Lot Group** (amber diamonds): individual lot group sizes.
+- **Avg fps** (grey line, left axis): average velocity per charge. The axis fits the readings.
+- **Lot fps** (pale grey dots): the velocity of each lot.
+- **Best group** (blue line, right axis): the best group at each charge. Lower is tighter.
+- **Lot group** (pale blue dots): each lot's group size.
+- A dashed line marks the load's **current** charge.
 
-Hover over a point to see its value, or over a diamond to see which lot it belongs to.
+On the printed data sheet, dashed lines show the slowest and fastest shot at each charge, with the band between them shaded. A charge on its own shows them as a small range bar. They need a shot string. Charges sit on a true scale, so uneven gaps show. A charge needs a velocity in the Range Log to show on the speed line; with no velocities at all, only the group line is drawn. Hover over a point to see its value, or over a dot to see which lot it belongs to. The printed data sheet uses the same chart.
 
 ![Screenshot: Charge Workup panel, performance chart showing velocity and group curves with individual lot markers](./images/workup-panel-chart.png)
 
@@ -459,9 +507,45 @@ To refine the load further, open the workup panel and use the **In Dev / Active*
 
 ![Screenshot: Charge Workup panel footer, status toggle and Log Entries button](./images/workup-panel-footer.png)
 
+#### Seating depth workup (COAL or CBTO)
+
+Once the charge is settled, tune the seating depth with a seating ladder. It follows the load: it uses **CBTO** when the load has one, and **COAL** otherwise.
+
+The charge must be settled first. If the load has a charge ladder, promote a charge before you start. Without a charge ladder, the load's charge is used.
+
+1. Open the workup panel and click **Start seating ladder**.
+2. Fill in **Longest**, **Shortest**, **Step**, **Unit** (mm or in) and **Rds/step**. Longest starts at the load's current length.
+3. Click **Start ladder**.
+
+> **Shorter seating raises pressure.** Start long, work down, and stay within your load data.
+
+Every lot from the seating ladder is pressed at the settled charge. The charge stays the same even if you change the recipe later.
+
+The seating ladder works like the charge ladder. Log lots, add or remove values, record range results and read the chart. Click **Promote** on the best length. It becomes the load's COAL or CBTO, the load is set to **Active**, and its lots are starred.
+
+When a load has both ladders, use the **Charge** and **Seating** switch at the top of the panel to move between them.
+
+#### Retuning the charge after seating
+
+A new seating depth can change the velocity. After you promote a seating value, the panel shows **Retune charge**.
+
+1. Click **Retune charge**.
+2. Fill in the ladder. It starts two steps either side of the current charge.
+3. Click **Start ladder**.
+
+The retune ladder runs at the promoted seating depth. It shows *at COAL 29.4mm* (or CBTO) in its range. Only lots pressed at that length count in the table and chart. Lots from earlier depths stay in the Journal and the Range Log.
+
+The retune replaces the earlier charge ladder in the panel. The load goes back to **In Development** until you promote a charge.
+
+![Screenshot: Charge Workup panel in Seating mode, COAL ladder table with the Charge and Seating switch and the Retune charge strip](./images/workup-seating-panel.png)
+
 #### Workup data in the printed data sheet
 
-When you print a load's **Data Sheet** from My Ammo, it includes the Charge Workup card if there's development data: the ladder summary, the charge table with the promoted step highlighted, and the performance chart.
+When you print a load's **Data Sheet** from My Ammo, it includes the Charge Workup card if there's development data: the ladder summary and the chart. The figures for each charge are in the **Performance** card above it.
+
+Until you promote a charge, the recipe's Powder line shows the current charge and the workup range, for example *Win. 231 · 4.3 gr · workup 4–4.4 gr*.
+
+With a seating ladder, the sheet adds a **Performance by COAL** (or **CBTO**) card and a **Seating workup** chart. Until you promote a length, the COAL or CBTO line shows the seating range, for example *29.6mm · workup 29.2–29.6 mm*.
 
 ![Screenshot: Printed load data sheet, Charge Workup section with charge table and performance chart](./images/workup-datasheet-print.png)
 
@@ -469,7 +553,7 @@ When you print a load's **Data Sheet** from My Ammo, it includes the Charge Work
 
 ### 2.4 Default Taxes & Fees
 
-The **Default Taxes** panel at the top of My Ammo sets the tax values filled in on every new entry. It shows as a one-line summary; click **Edit** to change the values and **Done** to fold it away again.
+The default taxes are the tax values filled in on every new entry. The **Taxes** button in the filter row of My Ammo shows the reload (**R**) and factory (**F**) rates. Hover over it to see them all. Click it to open the editor below it. Click **Done**, press Escape, or click anywhere else to close it.
 
 - **Reload**: sales tax percentage applied to reload component costs.
 - **Factory**: sales tax %, excise tax %, fixed fee amount, and the number of rounds that fee covers.
@@ -515,13 +599,15 @@ Factory entries take the same gauge, shell length, and projectile, plus optional
 
 There are eight component types: **Powder**, **Primer**, **Bullet**, and **Brass** for cartridges, plus **Hull**, **Wad**, **Shot**, and **Slug** for shotshells. Each type has its own section, with a colored edge that matches its icon.
 
-**Filter tags** at the top narrow the list to one type. Click a tag to filter; click it again to clear. When anything is at or below its alert, or out of stock, a **Low stock** tag appears too. Click it to see only what you need to buy.
+The row under the page title shows the count, the **filter tags** and the grand total. Filter tags narrow the list to one type. Click a tag to filter; click it again to clear. When anything is at or below its alert, or out of stock, a **Low stock** tag appears too. Click it to see only what you need to buy.
 
 ![Screenshot: My Components: filter tags and grouped sections](./images/inventory-filter-tags.png)
 
-Use the **Search** box to find components by name or notes.
+Use the **Search** box to find components by name or notes. The words you typed are highlighted on the cards and in the table.
 
-The **Bullets**, **Brass**, and **Hulls** sections get a **caliber filter** in their header (gauge for hulls) once they hold more than one caliber. Each section filters on its own, and its cash total follows the selected caliber.
+The **Bullets**, **Brass**, and **Hulls** sections get **caliber chips** in their header bar (gauges for hulls) once they hold more than one caliber. Each chip shows a count. Click a caliber to show only that caliber; click it again, or **All**, to go back. Each section filters on its own, and its cash total follows the selected caliber.
+
+Bullets, brass and hulls without a photo show a colored **caliber tag** in place of the type icon, in the same color as your ammo of that caliber. Their cards also get a thin left edge in that color. To turn the edge off, use **Caliber Color Edge** in Settings.
 
 Like My Ammo, My Components has **Cards** and **Table** views. Click the small arrow at the left of a section header to collapse it; the app remembers it.
 
@@ -541,7 +627,7 @@ A descriptive label, e.g. *Titegroup*, *CCI 500 Small Pistol*, *124gr FMJ RN*, *
 Upload a photo of the component. iPhone HEIC photos are converted automatically. The photo is resized for storage and shown as a thumbnail on the card or in the table's Photo column (see [3.2](#32-managing-components)). Click **Remove** to clear it.
 
 **Price** *(required)*  
-What you paid. For powder and shot, this is the price per pound (Imperial) or per kilogram (Metric). For everything else, it's the total price for the quantity below.
+What you paid, before tax and with shipping added. Taxes are applied in My Ammo, so don't include them here. For powder and shot, this is the price per pound (Imperial) or per kilogram (Metric). For everything else, it's the total price for the quantity below.
 
 **Quantity / Weight** *(required)*  
 - *Powder, Shot*: the weight the price covers (lb or kg). A 1 lb jug at $28.99 and a 4 lb jug at $89.99 both work out to the right price per pound in a load.
@@ -584,7 +670,7 @@ How much you have now. The unit depends on the type:
 - *Powder, Shot*: weight in lb or kg (matching the measurement system you selected)
 - *Primer, Bullet, Brass, Hull, Wad, Slug*: individual count
 
-Leave it blank to skip stock tracking. Only components with stock set can be deducted from the Journal.
+Leave it blank to skip stock tracking. The card and table then show a grey **Not tracked** pill. Only components with stock set can be deducted from the Journal.
 
 **Alert below** *(optional)*  
 A low-stock threshold, in the same unit as **Stock on hand**. At or below it, the stock pill turns orange. It's only a reminder; nothing is blocked.
@@ -615,7 +701,7 @@ Brass with **Consistency & Fit** or **Annealing** data shows a **Details** entry
 
 ### 3.2 Managing Components
 
-Click a card to edit it. On a card, the action buttons appear when you hover over it. In table view they're always in the row. These are the actions:
+Click a card to edit it. On a card, the **⋯** button is always there. The other action buttons appear when you hover over the card. In table view they're all in the row. These are the actions:
 
 | Button | Action |
 |--------|--------|
@@ -629,11 +715,11 @@ Click a card to edit it. On a card, the action buttons appear when you hover ove
 
 When you stop using a component, such as a powder you won't buy again, archive it instead of deleting it. You'll be asked to confirm. Archived components are hidden from the list, left out of the cash totals, and no longer offered in the Editor's inventory lists or the Journal's brass and hull lists. Loads already linked to one stay linked.
 
-When anything is archived, the count under the page title ends with an **"N archived hidden"** link, and each section header shows **"N archived"**. Click either to show archived components, and click **hide archived** to hide them again. Archived cards are dimmed and tagged **ARCHIVED**; table rows get a red edge and an **Archived** tag. Click **Restore** to make one active again.
+When anything is archived, the count at the start of the filter row ends with an **"N archived hidden"** link, and each section header shows **"N archived"**. Click either to show archived components, and click **hide archived** to hide them again. Archived cards are dimmed and tagged **ARCHIVED**; table rows get a red edge and an **Archived** tag. Click **Restore** to make one active again.
 
 ![Screenshot: Archived components, showing archived component tag and link to hide them at the top.](./images/archived-components.png)
 
-In **Table view**, the **Stock** column shows the same colored pill, with its unit (*primers*, *rounds*, *cases*, *hulls*, *wads*, *slugs*, *lb*, or *kg*), or a dash if not set. The **Level** column shows the same stock bar as the card, for components with an alert set. Hover over it for the amount and your alert. The **Used** column shows the Journal usage: the journalled amount on top, the deducted part under it.
+In **Table view**, the **Stock** column shows the same colored pill, with its unit (*primers*, *rounds*, *cases*, *hulls*, *wads*, *slugs*, *lb*, or *kg*), or **Not tracked** if not set. The **Level** column shows the same stock bar as the card, for components with an alert set. Hover over it for the amount and your alert. The **Used** column shows the Journal usage: the journalled amount on top, the deducted part under it.
 
 **Journal usage**
 
@@ -653,7 +739,7 @@ In **Table view**, click the **Name**, **Price**, or **Stock** column header ins
 
 **Photo thumbnails**
 
-Components with a photo (see [3.1](#31-adding-a-component)) show it as a thumbnail in place of the type icon on the card, or in the table's Photo column. Components without a photo show their type icon there instead. Hover over the thumbnail or icon, or tab to it and press Enter, to see the name, type, price, stock, lot number, and key specs.
+Components with a photo (see [3.1](#31-adding-a-component)) show it as a thumbnail in place of the type icon on the card, or in the table's Photo column. Components without a photo show their type icon there instead, or the caliber tag for bullets, brass and hulls. Hover over the thumbnail or icon, or tab to it and press Enter, to see the name, type, price, stock, lot number, and key specs.
 
 For brass, the popup also shows the OAL, case capacity, annealer and its settings. With two or more weighed cases, it shows the weight range, spread and SD.
 
@@ -829,6 +915,10 @@ At the top of the summary panel (when expanded) you can set the **Starting lot #
 
 ### 5.2 Managing Journal Entries
 
+The search, the caliber filter, **Starred** and **Show archived** stay set when you switch tabs. They clear when you clear them, or when the app restarts. **View in Journal** from another tab shows just that lot; when you leave, your own search and filters come back.
+
+Click the ammo's name in a row to open its **Data Sheet** (see [2.3](#23-managing-ammo-entries)). Close it to carry on where you were, or click **Show in My Ammo** to go to that ammo in My Ammo, where it's briefly outlined.
+
 Each entry row has action buttons on the right:
 
 | Button | Action |
@@ -975,10 +1065,10 @@ For every lot you can also record how it performed:
 Paste the shot string from your chronograph and the app works out **Avg fps**, **ES**, and **SD** for you. Those three fields are then locked so they always match the shots. SD is worked out over all the shots (population SD), the same way the Garmin Xero does. Sessions saved before 2.18.3 keep their SD until you edit them. Clear the shot string to type the numbers yourself. The shots are saved with the session. The session's range report shows them as a chart with the average and spread.
 
 **Importing from a Garmin Xero**
-Export the session from the Garmin Xero app as a CSV. Then click **Import CSV** next to the shot string and pick the file. The speed of every shot fills the shot string. Speeds are converted to fps or m/s to match your unit setting. Importing replaces what was in the field. If the file has no shot table, a message says so and the field is left as it was.
+Export the session from the Garmin Xero app as a CSV. Then click **Import CSV** next to the shot string and pick the file. The speed of every shot fills the shot string. Speeds are converted to fps or m/s to match your unit setting. Importing adds the shots after the ones already in the field, so you can import several files for one lot. If every shot in the file is already there, nothing is added and a note says so. If the file has no shot table, a message says so and the field is left as it was.
 
 **Charting a shot string**
-Once a lot has a shot string, a **Chart** button appears next to **Import CSV**. Click it to open the chart. It plots every shot in order, with lines at the minimum, maximum and average. Above the chart you see the shot count, Avg, Min, Max, ES and SD. Hover over a point to see that shot's speed.
+Once a lot has a shot string, a **Chart** button appears next to **Import CSV**. Click it to open the chart. It plots every shot in order, with the average as a blue line, a shaded band for ±1 SD around it, and dashed lines at the minimum and maximum. Above the chart you see the shot count, Avg, Min, Max, ES and SD. Hover over a point to see that shot's speed and how far it is from the average.
 
 Use the **⧉** button on a lot row to copy it when you fired several similar lots. At least one lot needs ammo selected before you can save.
 
@@ -990,7 +1080,7 @@ The **Imperial / Metric** toggle in the page header switches how velocity, group
 
 ### 6.2 Managing Range Sessions
 
-Sessions are listed newest first. Each lot chip in the row shows the average speed and group. A lot with a shot string also shows a tiny line of its shots before the speed; hover over the chip to see how many shots. Click a row to open its **range report** (see below). The report shows every lot in full: its ammo, velocity, shot string and target.
+Sessions are listed newest first. The search, the starred filter and the firearm or load you pick in the statistics stay set when you switch tabs. They clear when you clear them, or when the app restarts. Each lot chip in the row shows the average speed and group. A lot with a shot string also shows a tiny line of its shots before the speed; hover over the chip to see how many shots. Click a chip to open its ammo's **Data Sheet**; **Show in My Ammo** takes you to it in My Ammo. Click a row to open its **range report** (see below). The report shows every lot in full: its ammo, velocity, shot string and target.
 
 **Best group marking**: for each firearm, the lot with the smallest group gets a small gold bullseye on its lot badge. It moves automatically when you log a better group.
 
@@ -1001,9 +1091,9 @@ Each session row has action buttons on the right:
 |--------|--------|
 | ★ Star | Marks the session as a reference (see [Starring Sessions](#63-starring-sessions)) |
 | ✏️ Edit | Opens the session for editing, including adding and removing lots |
-| 🎯 Target | Opens the linked target in the Targets tab. Shown only when a target is linked. |
+| 🎯 Target | Opens the linked target in the Targets tab. When the session has several targets (for example one per lot), it opens a menu to pick one. Shown only when a target is linked. |
 | ↗ Journal | Opens the Journal at the session's lot. Shown only when a lot came from the Journal. With several, it opens the first. |
-| 🖨 Print | Opens the range report, ready to print (see below). |
+| Range report (a page with a chart) | Opens the range report (see below). It lights up when you point at the row, since clicking the row opens it too. |
 | ⋯ More | **Print report** opens the range report, ready to print. **Duplicate** copies the session, handy for regular outings with the same firearm at the same place. **Delete** removes the session and all its lots for good. |
 
 **Range report**
@@ -1041,7 +1131,7 @@ Click the **starred filter** (☆) in the page header to show only starred sessi
 
 ### 6.4 Range Log Statistics
 
-The **statistics panel** at the top of the Range Log sums up all your sessions. Click the bar to expand it.
+The **statistics panel** at the top of the Range Log sums up your sessions. When you search or pick a firearm, it sums up only the sessions in view. Click the bar to expand it.
 
 ![Screenshot: Range Log statistics panel expanded, showing KPI tiles and Rounds by Load cards with fps, SD, and group data](./images/range-log-stats.png)
 
@@ -1492,7 +1582,6 @@ Open it from the tab bar. You can also jump straight to one load:
 The tab then shows just that load. Add more loads, or click **Clear filters** to see them all.
 
 ![Screenshot: Performance tab showing the filters, summary bar, best-of tiles, and the load list with velocity, SD, group and mean radius bars, one load opened to show its sessions](./images/performance.png)
-<!-- IMAGE: performance.png added (2.18.3), from sample data; retake with your own data if you like. Remove targets-compare.png. -->
 
 ### What makes a row
 
@@ -1553,7 +1642,7 @@ When some loads have few groups or few chrono shots, a short note reminds you to
 
 Each group on a target counts on its own. A target without groups counts as one group.
 
-The thin line over the group and mean radius bars runs from the best group to the worst. On the velocity bar it runs from the slowest shot to the fastest; it needs a shot string. Velocity bars start just under the slowest shot in view, not at zero, so loads of similar speed can be told apart. Filter to one caliber for the clearest picture. When two loads' lines overlap, they are not clearly different yet. Hover the bar to see the figures.
+The thin line over the group and mean radius bars runs from the best group to the worst. On the velocity bar it runs from the slowest shot to the fastest; it needs a shot string. Velocity bars start just under the slowest shot in view, not at zero, so loads of similar speed can be told apart. Filter to one caliber for the clearest picture. When two loads' lines overlap, they are not clearly different yet. The min–max is written under the bar. Hover the bar to see the figures.
 
 All bars in a column share one scale. For SD, group and mean radius, a shorter bar is better.
 
@@ -1568,8 +1657,8 @@ Click a row, or its chevron, to see what is behind it. There is one line per tar
 
 Each line ends with three buttons:
 - **Target** (a target with an arrow) opens the target in Target Analysis. It only shows when the line has a target.
-- **Print** (🖨) opens the session's range report, the same one the Range Log prints (see [6.2](#62-managing-range-sessions)).
 - **Open** (↗) opens the session in the Range Log.
+- **Range report** (a page with a chart) shows the session's range report, the same one the Range Log prints (see [6.2](#62-managing-range-sessions)).
 
 ### Printing the report
 
@@ -1720,6 +1809,7 @@ The top right of the header has an **About** button and a **Settings** button.
 
 **Settings**
 - **Follow System Theme**: matches your device's light or dark mode, and switches as soon as the device does
+- **Caliber Color Edge**: shows the caliber color as a thin line on the left edge of My Ammo and My Components cards. On by default
 - **Currency Symbol**: changes the currency shown across cards, tables, and analysis views
 - **Cost Per Round Decimals**: controls how many decimal places are shown for per-round costs
 
