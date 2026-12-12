@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
-  <!-- barrel -->
-  <rect x="2" y="8" width="13" height="3.2" rx="1"/>
-  <!-- rear hammer hump -->
-  <path d="M13,8 L17,8 L17,5.5 L19,5.5 L19,11 L13,11 Z"/>
-  <!-- grip -->
-  <path d="M13,11 L19,11 L16.5,20.5 L12,20.5 L12,13 Z"/>
-  <!-- trigger guard -->
-  <ellipse cx="9.5" cy="15" rx="2.6" ry="2.8" fill="none" stroke="white" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Pistol facing left: slide on top, grip raked back, trigger guard in front of the grip -->
+  <rect x="2" y="5.5" width="19.5" height="4.5" rx="1"/>
+  <path d="M14 10 L20.6 10 L22 19.2 A.7.7 0 0 1 21.3 20 L17.4 20 A.8.8 0 0 1 16.6 19.4 Z"/>
+  <path d="M10 10 v1.6 a2.6 2.6 0 0 0 2.6 2.6 h2.1"/>
+  <path d="M12.6 10.8 v1.6" stroke-width="1.4"/>
 </svg>
