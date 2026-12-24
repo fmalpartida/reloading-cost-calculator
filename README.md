@@ -12,6 +12,22 @@
 
 **Your data is safe.** The online version stores everything in your browser, and the new address is on the same site, so your loads, journal, range log, firearms and targets are still there when you open it. Desktop users don't need to do anything.
 
+## Already cloned this repository?
+
+Update the `origin` remote in your existing clone to point to the new repository, then fetch its branches:
+
+```sh
+git remote set-url origin https://github.com/fmalpartida/reloading-tracker.git
+git remote -v
+git fetch origin
+```
+
+Changing the remote does not replace your local files or changes. To start with a clean checkout instead, clone the new repository:
+
+```sh
+git clone https://github.com/fmalpartida/reloading-tracker.git
+```
+
 ## What Reloading Tracker does
 
 From the bench to the range: define your components and loads, log every pressing session with its own lot number, print a label for every box, then record how each lot shot and find the loads worth pressing again.
